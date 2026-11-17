@@ -1,3 +1,4 @@
+
 class Story {
 
     constructor() {
@@ -40,24 +41,45 @@ class Story {
             // =================================
 
             new BasketballScene(),       // 5
-            new RunningScene(),           // 6
-            new DuckScene(),              // 7
-            new FireDrillScene(),         // 8
-            new HealthCheckScene(),       // 9
-            new WarungScene(),            // 10
-            new FutsalScene(),            // 11
-            new SummareconScene(),        // 12
-
-            new GoodbyeScene(),           // 13
-            new ProjectCharterScene(),    // 14
+            new RunningScene(),          // 6
+            new DuckScene(),             // 7
+            new FireDrillScene(),        // 8
+            new HealthCheckScene(),      // 9
+            new WarungScene(),           // 10
+            new FutsalScene(),           // 11
+            new SummareconScene(),       // 12
+            new GoodbyeScene(),          // 13
+            new ProjectCharterScene(),   // 14
 
 
             // =================================
             // OCTOBER 2026 (15-16)
             // =================================
 
-            new PreparationScene(),       // 15
-            new GetWellSoonScene()        // 16
+            new PreparationScene(),     // 15
+            new GetWellSoonScene(),     // 16
+
+
+            // =================================
+            // NOVEMBER 2026 (17-32)
+            // =================================
+
+            new RoadTripScene(),         // 17
+            new CarSingalongScene(),     // 18
+            new KopiKlotokScene(),       // 19
+            new CimoryDairylandScene(),  // 20
+            new VillaArrivalScene(),     // 21
+            new KitchenTeamScene(),      // 22
+            new RendangArrivalScene(),   // 23
+            new BBQPreparationScene(),   // 24
+            new BilliardGameScene(),     // 25
+            new MysteryBoxScene(),       // 26
+            new SharingSectionScene(),   // 27
+            new SubuhPrayerScene(),      // 28
+            new MorningChoresScene(),    // 29
+            new MorningExerciseScene(),  // 30
+            new SwimmingPoolScene(),     // 31
+            new GroupPhotoScene()        // 32
 
         ];
 
@@ -84,6 +106,12 @@ class Story {
                 start: 15,
                 end: 16,
                 label: "OCTOBER 2026"
+            },
+
+            november: {
+                start: 17,
+                end: 32,
+                label: "NOVEMBER 2026"
             }
 
         };
@@ -138,6 +166,9 @@ class Story {
 
         this.octoberButton =
             document.getElementById("month-october");
+
+        this.novemberButton =
+            document.getElementById("month-november");
 
         this.backHomeButton =
             document.getElementById("back-home-button");
@@ -242,6 +273,28 @@ class Story {
 
                     this.playMusic();
                     this.startMonth("october");
+
+                }
+            );
+
+        }
+
+
+        // =====================================
+        // NOVEMBER BUTTON
+        // =====================================
+
+        if (this.novemberButton) {
+
+            this.novemberButton.addEventListener(
+                "click",
+                (event) => {
+
+                    event.preventDefault();
+                    event.stopPropagation();
+
+                    this.playMusic();
+                    this.startMonth("november");
 
                 }
             );
