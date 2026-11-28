@@ -61,7 +61,7 @@ class Story {
 
 
             // =================================
-            // NOVEMBER 2026 (17-32)
+            // NOVEMBER 2026 (17-34)
             // =================================
 
             new RoadTripScene(),         // 17
@@ -79,7 +79,13 @@ class Story {
             new MorningChoresScene(),    // 29
             new MorningExerciseScene(),  // 30
             new SwimmingPoolScene(),     // 31
-            new GroupPhotoScene()        // 32
+            new GroupPhotoScene(),       // 32
+
+            // NEW MEMORY 1
+            new KaraokeScene(),          // 33
+
+            // NEW MEMORY 2
+            new QualityMonthScene()      // 34
 
         ];
 
@@ -110,7 +116,7 @@ class Story {
 
             november: {
                 start: 17,
-                end: 32,
+                end: 34,
                 label: "NOVEMBER 2026"
             }
 

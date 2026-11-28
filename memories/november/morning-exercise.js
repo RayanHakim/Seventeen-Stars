@@ -20,7 +20,7 @@ class MorningExerciseScene {
             "ME", "SH", "KI", "BE",
             "PU", "GE", "SA", "AD",
             "AR", "EK", "FA", "HA",
-            "ST", "ZA", "AL"
+            "ST", "ZA"
         ];
 
         // 15 colors for 15 participants.

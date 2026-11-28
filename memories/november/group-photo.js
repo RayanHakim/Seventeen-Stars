@@ -14,7 +14,7 @@ class GroupPhotoScene {
         this.participants = [
             "ME", "SH", "KI", "BE", "PU", "GE",
             "SA", "AD", "AR", "EK", "FA", "HA",
-            "ST", "ZA", "AL"
+            "ST", "ZA"
         ];
 
         this.photoMessage = "ONE LAST PHOTO BEFORE HEADING HOME";

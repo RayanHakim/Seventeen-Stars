@@ -418,7 +418,8 @@ class MysteryBoxScene {
         // NA and AJ are not included.
 
         let participants = [
-
+            
+            "ME",
             "SH",
             "KI",
             "BE",
@@ -431,9 +432,7 @@ class MysteryBoxScene {
             "FA",
             "HA",
             "ST",
-            "ZA",
-            "AL"
-
+            "ZA"        
         ];
 
         let startX = width * 0.15;

@@ -34,7 +34,7 @@ class SwimmingPoolScene {
     "ME", "SH", "KI", "BE",
     "PU", "GE", "SA", "AD",
     "AR", "EK", "FA", "HA",
-    "ST", "ZA", "AL"
+    "ST", "ZA"
 ];
 
         this.colors = [
