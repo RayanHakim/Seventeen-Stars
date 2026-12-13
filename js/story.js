@@ -56,8 +56,8 @@ class Story {
             // OCTOBER 2026 (15-16)
             // =================================
 
-            new PreparationScene(),     // 15
-            new GetWellSoonScene(),     // 16
+            new PreparationScene(),      // 15
+            new GetWellSoonScene(),      // 16
 
 
             // =================================
@@ -80,12 +80,15 @@ class Story {
             new MorningExerciseScene(),  // 30
             new SwimmingPoolScene(),     // 31
             new GroupPhotoScene(),       // 32
-
-            // NEW MEMORY 1
             new KaraokeScene(),          // 33
+            new QualityMonthScene(),     // 34
 
-            // NEW MEMORY 2
-            new QualityMonthScene()      // 34
+
+            // =================================
+            // DECEMBER 2026 (35)
+            // =================================
+
+            new TennisScene()            // 35
 
         ];
 
@@ -118,6 +121,12 @@ class Story {
                 start: 17,
                 end: 34,
                 label: "NOVEMBER 2026"
+            },
+
+            december: {
+                start: 35,
+                end: 35,
+                label: "DECEMBER 2026"
             }
 
         };
@@ -175,6 +184,9 @@ class Story {
 
         this.novemberButton =
             document.getElementById("month-november");
+
+        this.decemberButton =
+            document.getElementById("month-december");
 
         this.backHomeButton =
             document.getElementById("back-home-button");
@@ -301,6 +313,28 @@ class Story {
 
                     this.playMusic();
                     this.startMonth("november");
+
+                }
+            );
+
+        }
+
+
+        // =====================================
+        // DECEMBER BUTTON
+        // =====================================
+
+        if (this.decemberButton) {
+
+            this.decemberButton.addEventListener(
+                "click",
+                (event) => {
+
+                    event.preventDefault();
+                    event.stopPropagation();
+
+                    this.playMusic();
+                    this.startMonth("december");
 
                 }
             );
