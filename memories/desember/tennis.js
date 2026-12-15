@@ -5,7 +5,7 @@ class TennisScene {
         this.month = "DECEMBER 2026";
         this.title = "TENNIS";
         this.subtitle = "A little match with the Seventeen Stars.";
-        this.buttonText = "BACK TO MEMORIES";
+        this.buttonText = "Next";
 
         // NINE STARS - KEEP ORIGINAL CHARACTERS
         this.stars = [
@@ -106,7 +106,7 @@ class TennisScene {
         this.hitboxes = [];
         this.hitKeyWasDown = false;
 
-        this.buttonText = "BACK TO MEMORIES";
+        this.buttonText = "Next";
     }
 
 
