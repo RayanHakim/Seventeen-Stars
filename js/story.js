@@ -90,7 +90,8 @@ class Story {
 
             new TennisScene(),             // 35
             new PancongScene(),            // 36
-            new MantapScene()              // 37
+            new MantapScene(),              // 37
+            new KeychainScene()             // 38
 
         ];
 
@@ -127,7 +128,7 @@ class Story {
 
             december: {
                 start: 35,
-                end: 37,
+                end: 38,
                 label: "DECEMBER 2026"
             }
 

@@ -6,7 +6,7 @@ class MantapScene {
         this.month = "DECEMBER 2026";
         this.title = "MANTAP";
         this.subtitle = "A little evaluation, a lot of appreciation.";
-        this.buttonText = "BACK TO MEMORIES";
+        this.buttonText = "Next";
 
         // =========================================
         // EVALUATION CRITERIA
@@ -63,7 +63,7 @@ class MantapScene {
 
         this.hitboxes = [];
 
-        this.buttonText = "BACK TO MEMORIES";
+        this.buttonText = "Next";
     }
 
 
