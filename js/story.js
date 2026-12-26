@@ -1,4 +1,4 @@
-
+﻿
 class Story {
 
     constructor() {
@@ -91,8 +91,10 @@ class Story {
             new TennisScene(),             // 35
             new PancongScene(),            // 36
             new MantapScene(),              // 37
-            new KeychainScene()             // 38
-
+            new KeychainScene(),             // 38
+            new BloodDonationScene(),        // 39
+            new TMIIScene(),                 // 40
+            new HiveScene()                  // 41
         ];
 
 
@@ -128,7 +130,7 @@ class Story {
 
             december: {
                 start: 35,
-                end: 38,
+                end: 41,
                 label: "DECEMBER 2026"
             }
 
@@ -928,3 +930,4 @@ class Story {
     }
 
 }
+
